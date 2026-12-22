@@ -1,0 +1,188 @@
+/* General Styling */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text-align: center;
+    min-height: 100vh;
+
+    background-image: url("./1.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Header */
+
+h1 {
+    background-color: rgba(20, 25, 75, 0.90);
+    color: white;
+    padding: 25px;
+    margin: 0;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px black;
+}
+
+/* Navigation */
+
+.navbar {
+    background-color: rgba(15, 25, 60, 0.90);
+    padding: 15px;
+}
+
+.navbar .nav-link {
+    text-decoration: none;
+    background-color: #a8dfff;
+    color: #10234d !important;
+    padding: 12px 18px !important;
+    margin: 5px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    background-color: white;
+    color: #14265e !important;
+}
+
+/* Headings */
+
+h2 {
+    color: white;
+    text-shadow: 2px 2px 5px black;
+    font-weight: bold;
+}
+
+/* Paragraph */
+
+p {
+    color: white;
+    font-size: 17px;
+    text-shadow: 1px 1px 4px black;
+}
+
+/* Home Section */
+
+.home-section {
+    padding-top: 30px;
+}
+
+.home-section .lead {
+    font-size: 22px;
+}
+
+/* Buttons */
+
+.btn-info {
+    background-color: #a8dfff;
+    color: #10234d;
+    border: none;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.btn-info:hover {
+    background-color: white;
+    color: darkblue;
+}
+
+/* Course Cards */
+
+.course-card {
+    background-color: rgba(15, 25, 60, 0.90);
+    border: 1px solid #a8dfff;
+    border-radius: 12px;
+    padding: 15px;
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(168, 223, 255, 0.3);
+}
+
+.course-card h3 {
+    color: #a8dfff;
+    font-size: 22px;
+}
+
+.course-card p {
+    color: white;
+}
+
+/* Student Form Card */
+
+.student-card {
+    background-color: rgba(15, 25, 60, 0.90);
+    border: 1px solid #a8dfff;
+    border-radius: 12px;
+}
+
+.form-label {
+    color: white;
+    font-weight: bold;
+}
+
+.form-control {
+    border: 1px solid #a8dfff;
+    border-radius: 6px;
+}
+
+/* Contact Card */
+
+.contact-card {
+    background-color: rgba(15, 25, 60, 0.90);
+    border: 1px solid #a8dfff;
+    border-radius: 12px;
+}
+
+.contact-card h3 {
+    color: #a8dfff;
+    margin-bottom: 20px;
+}
+
+/* Student Table */
+
+.student-table {
+    background-color: rgba(15, 25, 60, 0.90);
+    color: white;
+    border-color: #a8dfff;
+}
+
+.student-table th {
+    background-color: #263d80;
+    color: white;
+}
+
+.student-table td {
+    background-color: rgba(15, 25, 60, 0.85);
+    color: white;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .navbar-nav {
+        align-items: center;
+    }
+
+    .navbar .nav-link {
+        width: 150px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    body {
+        background-attachment: scroll;
+    }
+}
